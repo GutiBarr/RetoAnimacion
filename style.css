@@ -1,0 +1,129 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#loading-container {
+  width: 250px;
+  height: 250px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.huella {
+  position: relative;
+  width: 120px;
+  height: 120px;
+}
+
+.almohadilla {
+  position: absolute;
+  background-color: black;
+}
+
+.principal {
+  width: 50px;
+  height: 55px;
+  bottom: 8px;
+  left: 29%;
+  border-radius: 50%;
+  /* width: 50px;
+  height: 60px;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 50%; */
+  /* border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; */
+}
+
+.dedo {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+}
+
+.dedo1 {
+  top: 42px;
+  left: 24px;
+  animation: pulso-dedo 2.4s ease-in-out infinite;
+  animation-delay: 0s;
+}
+
+.dedo2 {
+  top: 33px;
+  left: 41px;
+  animation: pulso-dedo 2.4s ease-in-out infinite;
+  animation-delay: 0.6s;
+}
+
+.dedo3 {
+  top: 33px;
+  right: 41px;
+  animation: pulso-dedo 2.4s ease-in-out infinite;
+  animation-delay: 1.2s;
+}
+
+.dedo4 {
+  top: 42px;
+  right: 24px;
+  animation: pulso-dedo 2.4s ease-in-out infinite;
+  animation-delay: 1.8s;
+}
+
+@keyframes pulso-dedo {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  20% {
+    transform: scale(1.5);
+    opacity: 1;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+}
+
+.dedo1, .dedo2, .dedo3, .dedo4 {
+  animation-name: pulso-dedo;
+}
+
+.texto {
+  position: absolute;
+  bottom: 30px;
+  left: 25%;
+  font-family: "Arial", sans-serif;
+  font-size: 0.8rem;
+  color: black;
+  font-weight: 600;
+  letter-spacing: 1px;
+  animation: mover-linea 1.8s ease-in-out infinite;
+}
+
+@keyframes mover-linea {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
